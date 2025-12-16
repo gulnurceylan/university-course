@@ -1,0 +1,10 @@
+
+# University Course Management System
+
+This project is a simple JavaScript application for managing students and their courses.
+
+It uses classes, callbacks, and basic array methods to calculate averages and analyze student data.
+
+To run the project, use:
+bash
+node main.js
